@@ -4,7 +4,7 @@ AIrony는 회원, 숙소, 예약·결제, 쿠폰, 찜, 상담 채팅을 중심�
 
 `User`, `Accommodation`, `Reservation`, `Coupon`, `ChatRoom`이 중심 엔티티이며, `UserCoupon`과 `AccommodationLike`가 다대다 관계를 풀어 주는 연결 엔티티 역할을 합니다.
 
-## Mermaid ERD
+## ERD
 
 ```mermaid
 erDiagram
