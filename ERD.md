@@ -254,9 +254,3 @@ erDiagram
 | `accommodation_likes` | 회원의 숙소 찜 관계 관리 |
 | `chat_rooms` | 회원과 관리자 사이의 상담방 관리 |
 | `chat_messages` | 상담방 메시지 이력 관리 |
-
-## 확인이 필요한 부분
-
-- TODO: 운영 DB에 `accommodations(region, status, price)` 복합 인덱스가 마이그레이션으로 적용되는지 확인해야 합니다. 엔티티에는 해당 인덱스 선언이 없습니다.
-- TODO: 일부 `@JoinColumn`에 `nullable = false`가 명시되지 않았습니다. 실제 DB 스키마의 NULL 허용 여부를 확인해야 합니다.
-- TODO: 환불을 결제당 한 건만 허용하려면 `refunds.payment_id` 유니크 제약 또는 별도의 부분 환불 정책이 필요합니다.
